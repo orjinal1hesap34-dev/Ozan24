@@ -1,0 +1,6 @@
+{
+  "name": "OranRadar",
+  "description": "Futbol maçları için API-Football v3 tabanlı canlı fikstür, oran takibi, maç öncesi istatistik veritabanı ve olasılık/değer analiz platformu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
